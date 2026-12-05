@@ -1,1 +1,628 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EV Global ATM Network | Worldwide Banking</title>
+
+    <meta name="description" content="EV Global ATM Network is an international ATM services platform headquartered in Wau Town, South Sudan, designed to connect customers to participating ATM networks worldwide.">
+
+    <meta name="theme-color" content="#0b1730">
+    <meta name="author" content="EV Global ATM Network">
+    <meta name="application-name" content="EV Global ATM">
+
+    <meta property="og:title" content="EV Global ATM Network">
+    <meta property="og:description" content="Connecting the world through accessible ATM services.">
+    <meta property="og:type" content="website">
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Mobile application settings -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="EV Global ATM">
+
+    <!-- Accessibility and browser support -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+</head>
+
+<body>
+
+    <!-- =========================================
+         APPLICATION LOADING SCREEN
+    ========================================== -->
+
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">EV</div>
+            <h1>EV GLOBAL ATM</h1>
+            <p>Connecting the world financially</p>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+
+    <!-- =========================================
+         MAIN APPLICATION WRAPPER
+    ========================================== -->
+
+    <div class="app-container" id="app-container">
+
+        <!-- TOP ANNOUNCEMENT BAR -->
+
+        <div class="announcement-bar">
+            <p>
+                🌍 Welcome to EV Global ATM Network —
+                Building connections across borders.
+            </p>
+            <span class="headquarters-label">
+                Headquartered in Wau, South Sudan
+            </span>
+        </div>
+
+
+        <!-- =====================================
+             MAIN HEADER AND NAVIGATION
+        ====================================== -->
+
+        <header class="main-header">
+
+            <div class="header-container">
+
+                <a href="#home" class="brand" aria-label="EV Global ATM home">
+
+                    <div class="brand-logo">
+                        <span>EV</span>
+                    </div>
+
+                    <div class="brand-information">
+                        <h1>EV GLOBAL ATM</h1>
+                        <span>INTERNATIONAL NETWORK</span>
+                    </div>
+
+                </a>
+
+
+                <button
+                    class="mobile-menu-button"
+                    id="mobile-menu-button"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="main-navigation">
+                    ☰
+                </button>
+
+
+                <nav class="main-navigation" id="main-navigation">
+
+                    <a href="#home" class="nav-link active">Home</a>
+
+                    <a href="#services" class="nav-link">Services</a>
+
+                    <a href="#atm-network" class="nav-link">ATM Network</a>
+
+                    <a href="#currencies" class="nav-link">Currencies</a>
+
+                    <a href="#about" class="nav-link">About EV</a>
+
+                    <a href="#contact" class="nav-link">Contact</a>
+
+                </nav>
+
+
+                <div class="header-actions">
+
+                    <button
+                        class="language-button"
+                        id="language-button"
+                        type="button">
+                        🌐 EN
+                    </button>
+
+                    <a href="#login" class="login-button">
+                        Sign In
+                    </a>
+
+                    <a href="#register" class="register-button">
+                        Get Started
+                    </a>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =====================================
+             MAIN CONTENT
+        ====================================== -->
+
+        <main>
+
+
+            <!-- =================================
+                 HERO SECTION
+            ================================== -->
+
+            <section class="hero-section" id="home">
+
+                <div class="hero-background-decoration"></div>
+
+                <div class="hero-container">
+
+                    <div class="hero-content">
+
+                        <div class="hero-badge">
+                            <span class="status-dot"></span>
+                            THE FUTURE OF GLOBAL ATM ACCESS
+                        </div>
+
+                        <h2>
+                            Your Money.
+                            <span>Your World.</span>
+                            Your Freedom.
+                        </h2>
+
+                        <p class="hero-description">
+                            Discover a connected ATM experience.
+                            EV Global ATM Network aims to bring
+                            participating ATM services, cash access
+                            and financial convenience closer to people
+                            across the world.
+                        </p>
+
+                        <div class="hero-buttons">
+
+                            <a href="#services" class="primary-button">
+                                Explore Our Services
+                                <span>→</span>
+                            </a>
+
+                            <a href="#atm-network" class="secondary-button">
+                                Discover Our Network
+                            </a>
+
+                        </div>
+
+                        <div class="hero-trust-information">
+
+                            <div class="trust-item">
+                                <span class="trust-icon">🌍</span>
+                                <div>
+                                    <strong>Global Vision</strong>
+                                    <small>International reach</small>
+                                </div>
+                            </div>
+
+                            <div class="trust-item">
+                                <span class="trust-icon">🏦</span>
+                                <div>
+                                    <strong>ATM Connections</strong>
+                                    <small>Partner networks</small>
+                                </div>
+                            </div>
+
+                            <div class="trust-item">
+                                <span class="trust-icon">🔒</span>
+                                <div>
+                                    <strong>Security First</strong>
+                                    <small>Designed for protection</small>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- HERO ATM CARD -->
+
+                    <div class="hero-visual">
+
+                        <div class="hero-card-decoration decoration-one"></div>
+                        <div class="hero-card-decoration decoration-two"></div>
+
+                        <div class="hero-atm-card">
+
+                            <div class="atm-card-top">
+                                <span class="card-brand">EV</span>
+                                <span class="card-network">GLOBAL NETWORK</span>
+                            </div>
+
+                            <div class="card-chip">▦</div>
+
+                            <div class="card-number">
+                                EV GLOBAL ATM NETWORK
+                            </div>
+
+                            <div class="card-bottom">
+                                <div>
+                                    <small>NETWORK HEADQUARTERS</small>
+                                    <strong>WAU, SOUTH SUDAN</strong>
+                                </div>
+                                <span class="card-symbol">◎</span>
+                            </div>
+
+                        </div>
+
+                        <div class="floating-card floating-card-one">
+                            <span>🌐</span>
+                            <div>
+                                <strong>Global Connections</strong>
+                                <small>International vision</small>
+                            </div>
+                        </div>
+
+                        <div class="floating-card floating-card-two">
+                            <span>🏧</span>
+                            <div>
+                                <strong>EV ATM Network</strong>
+                                <small>Owned and partner ATMs</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 NETWORK STATISTICS
+            ================================== -->
+
+            <section class="statistics-section">
+
+                <div class="statistics-container">
+
+                    <div class="statistic-item">
+                        <span class="statistic-icon">🌎</span>
+                        <div>
+                            <h3>Global</h3>
+                            <p>Expansion Vision</p>
+                        </div>
+                    </div>
+
+                    <div class="statistic-item">
+                        <span class="statistic-icon">🏧</span>
+                        <div>
+                            <h3>Two Networks</h3>
+                            <p>Owned and Partner ATMs</p>
+                        </div>
+                    </div>
+
+                    <div class="statistic-item">
+                        <span class="statistic-icon">💱</span>
+                        <div>
+                            <h3>Multi-Currency</h3>
+                            <p>Planned Currency Support</p>
+                        </div>
+                    </div>
+
+                    <div class="statistic-item">
+                        <span class="statistic-icon">📍</span>
+                        <div>
+                            <h3>Wau Town</h3>
+                            <p>Proposed Headquarters</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="statistics-disclaimer">
+                    These are service objectives and business ambitions,
+                    not claims of existing ATM coverage or live transaction volume.
+                </p>
+
+            </section>
+
+
+            <!-- =================================
+                 CUSTOMER DASHBOARD PREVIEW
+            ================================== -->
+
+            <section class="dashboard-section" id="dashboard">
+
+                <div class="section-heading">
+
+                    <span class="section-eyebrow">
+                        CUSTOMER EXPERIENCE
+                    </span>
+
+                    <h2>
+                        Your Financial
+                        <span>Command Centre</span>
+                    </h2>
+
+                    <p>
+                        A convenient place to explore your ATM services,
+                        manage your preferences and review account activity.
+                    </p>
+
+                </div>
+
+
+                <div class="dashboard-container">
+
+                    <div class="dashboard-topbar">
+
+                        <div>
+                            <h3>Welcome to EV Global ATM</h3>
+                            <p>Your personal ATM service dashboard</p>
+                        </div>
+
+                        <span class="demo-label">
+                            DEMO PREVIEW
+                        </span>
+
+                    </div>
+
+
+                    <div class="dashboard-grid">
+
+                        <!-- ACCOUNT OVERVIEW -->
+
+                        <div class="dashboard-card account-overview">
+
+                            <div class="card-heading">
+                                <h4>Account Overview</h4>
+                                <span>👤</span>
+                            </div>
+
+                            <p class="account-placeholder">
+                                Sample account display
+                            </p>
+
+                            <h2>Not Connected</h2>
+
+                            <p class="account-note">
+                                Connect an authorized banking provider
+                                to display verified account information.
+                            </p>
+
+                            <button
+                                class="dashboard-action-button"
+                                type="button"
+                                data-action="connect-account">
+                                Explore Account Connection
+                            </button>
+
+                        </div>
+
+
+                        <!-- WITHDRAWAL -->
+
+                        <div class="dashboard-card action-card">
+
+                            <div class="action-card-icon withdrawal-icon">
+                                ↓
+                            </div>
+
+                            <h4>Cash Withdrawal</h4>
+
+                            <p>
+                                Explore how cash withdrawals could work
+                                through participating ATM networks.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="text-action"
+                                data-action="withdraw">
+                                Explore Withdrawal →
+                            </button>
+
+                        </div>
+
+
+                        <!-- DEPOSIT -->
+
+                        <div class="dashboard-card action-card">
+
+                            <div class="action-card-icon deposit-icon">
+                                ↑
+                            </div>
+
+                            <h4>Cash Deposit</h4>
+
+                            <p>
+                                Discover deposit services available through
+                                compatible cash-deposit machines.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="text-action"
+                                data-action="deposit">
+                                Explore Deposits →
+                            </button>
+
+                        </div>
+
+
+                        <!-- FIND ATM -->
+
+                        <div class="dashboard-card action-card">
+
+                            <div class="action-card-icon location-icon">
+                                📍
+                            </div>
+
+                            <h4>Find an ATM</h4>
+
+                            <p>
+                                Explore our planned ATM locator and
+                                participating network locations.
+                            </p>
+
+                            <a href="#atm-network" class="text-action">
+                                Explore ATM Network →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 ATM SERVICES
+            ================================== -->
+
+            <section class="services-section" id="services">
+
+                <div class="section-heading">
+
+                    <span class="section-eyebrow">
+                        OUR SERVICES
+                    </span>
+
+                    <h2>
+                        Banking Access
+                        <span>Without Borders</span>
+                    </h2>
+
+                    <p>
+                        Our planned services combine ATM technology,
+                        financial partnerships and international accessibility.
+                    </p>
+
+                </div>
+
+
+                <div class="services-grid">
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">💵</div>
+
+                        <h3>Cash Withdrawal</h3>
+
+                        <p>
+                            Access cash through participating ATM operators
+                            and approved EV ATM locations.
+                        </p>
+
+                        <a href="#atm-network">
+                            Learn More →
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">💰</div>
+
+                        <h3>Cash Deposit</h3>
+
+                        <p>
+                            Deposit cash through compatible machines
+                            connected to supported financial providers.
+                        </p>
+
+                        <a href="#atm-network">
+                            Learn More →
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">💳</div>
+
+                        <h3>ATM Card Services</h3>
+
+                        <p>
+                            Explore future card partnerships and compatible
+                            card-based ATM access.
+                        </p>
+
+                        <a href="#about">
+                            Learn More →
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">🌍</div>
+
+                        <h3>International Access</h3>
+
+                        <p>
+                            Build connections with approved ATM operators
+                            in participating countries.
+                        </p>
+
+                        <a href="#currencies">
+                            Learn More →
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">💱</div>
+
+                        <h3>Currency Support</h3>
+
+                        <p>
+                            Plan support for different currencies,
+                            transparent exchange rates and applicable fees.
+                        </p>
+
+                        <a href="#currencies">
+                            Learn More →
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">📊</div>
+
+                        <h3>Transaction Records</h3>
+
+                        <p>
+                            Provide customers with secure transaction
+                            records once banking integrations are available.
+                        </p>
+
+                        <a href="#dashboard">
+                            Learn More →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 ATM NETWORK
+            ================================== -->
+
+            <section class="atm-network-section" id="atm-network">
+
+                <div class="atm-network-container">
+
+                    <div class="atm-network-content">
+
+                        <span class="section-eyebrow">
+                            OUR INTERNATIONAL NETWORK
+   
