@@ -1,1 +1,384 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="EV Global ATM Network - Offline support page.">
+
+  <title>You're Offline | EV Global ATM Network</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #081426;
+      --navy-light: #10233d;
+      --gold: #d9ad55;
+      --gold-light: #f4d58c;
+      --white: #ffffff;
+      --muted: #a9b5c6;
+      --surface: #12243b;
+      --border: rgba(255,255,255,0.09);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: "DM Sans", sans-serif;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 80% 15%, rgba(217,173,85,0.13), transparent 28%),
+        radial-gradient(circle at 10% 85%, rgba(36,92,150,0.18), transparent 30%),
+        var(--navy);
+    }
+
+    .top-bar {
+      padding: 17px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 45px;
+      height: 45px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      color: var(--navy);
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      font-family: "Outfit", sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      box-shadow: 0 5px 20px rgba(217,173,85,0.2);
+    }
+
+    .brand-name {
+      font-family: "Outfit", sans-serif;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+
+    .brand-subtitle {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 1.5px;
+    }
+
+    .network-label {
+      color: var(--gold-light);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+    }
+
+    main {
+      width: min(100% - 36px, 650px);
+      margin: auto;
+      padding: 65px 0;
+      text-align: center;
+    }
+
+    .offline-icon {
+      width: 112px;
+      height: 112px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 30px;
+      border: 1px solid rgba(217,173,85,0.3);
+      border-radius: 32px;
+      background: linear-gradient(145deg, #18314d, #0c1c31);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+    }
+
+    .offline-icon svg {
+      width: 55px;
+      height: 55px;
+      stroke: var(--gold-light);
+      fill: none;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      margin-bottom: 20px;
+      border: 1px solid rgba(255,190,100,0.25);
+      border-radius: 30px;
+      color: #ffd18b;
+      background: rgba(255,190,100,0.08);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ffbd65;
+      box-shadow: 0 0 10px #ffbd65;
+    }
+
+    h1 {
+      margin-bottom: 17px;
+      font-family: "Outfit", sans-serif;
+      font-size: clamp(32px, 7vw, 49px);
+      line-height: 1.12;
+      letter-spacing: -1.5px;
+    }
+
+    h1 span {
+      color: var(--gold-light);
+    }
+
+    .description {
+      max-width: 490px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .information-card {
+      margin: 35px 0 25px;
+      padding: 23px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: rgba(255,255,255,0.035);
+      text-align: left;
+    }
+
+    .information-card h2 {
+      margin-bottom: 17px;
+      font-family: "Outfit", sans-serif;
+      font-size: 16px;
+    }
+
+    .tip {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin: 13px 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .tip-icon {
+      flex: 0 0 27px;
+      width: 27px;
+      height: 27px;
+      display: grid;
+      place-items: center;
+      border-radius: 9px;
+      color: var(--gold-light);
+      background: rgba(217,173,85,0.12);
+      font-weight: 800;
+    }
+
+    .retry-button {
+      width: 100%;
+      min-height: 55px;
+      padding: 15px 24px;
+      border: none;
+      border-radius: 13px;
+      color: #111c2a;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      font-family: "DM Sans", sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 9px 25px rgba(217,173,85,0.15);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .retry-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 13px 30px rgba(217,173,85,0.24);
+    }
+
+    .retry-button:active {
+      transform: scale(0.98);
+    }
+
+    .home-link {
+      display: inline-block;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .home-link:hover {
+      color: var(--gold-light);
+    }
+
+    footer {
+      padding: 22px 15px;
+      border-top: 1px solid var(--border);
+      color: #8493a8;
+      font-size: 11px;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    footer strong {
+      color: var(--gold-light);
+    }
+
+    @media (max-width: 480px) {
+      .top-bar {
+        padding: 14px 18px;
+      }
+
+      .network-label {
+        display: none;
+      }
+
+      main {
+        padding: 45px 0;
+      }
+
+      .offline-icon {
+        width: 95px;
+        height: 95px;
+      }
+
+      .information-card {
+        padding: 19px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-logo">EV</div>
+      <div>
+        <div class="brand-name">EV GLOBAL</div>
+        <span class="brand-subtitle">ATM NETWORK</span>
+      </div>
+    </div>
+
+    <div class="network-label">GLOBAL FINANCIAL NETWORK</div>
+  </header>
+
+  <main>
+    <div class="offline-icon">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M2 8.5a16 16 0 0 1 20 0"/>
+        <path d="M5 12a11 11 0 0 1 14 0"/>
+        <path d="M8.5 15.5a5.5 5.5 0 0 1 7 0"/>
+        <path d="M12 19h.01"/>
+        <path d="M3 3l18 18"/>
+      </svg>
+    </div>
+
+    <div class="status">
+      <span class="status-dot"></span>
+      CONNECTION UNAVAILABLE
+    </div>
+
+    <h1>You're currently <span>offline.</span></h1>
+
+    <p class="description">
+      It looks like your internet connection is unavailable.
+      Don't worry — EV Global ATM Network is ready to reconnect
+      when your connection returns.
+    </p>
+
+    <section class="information-card">
+      <h2>What can you do?</h2>
+
+      <div class="tip">
+        <span class="tip-icon">1</span>
+        <span>Check that your mobile data or Wi-Fi is switched on.</span>
+      </div>
+
+      <div class="tip">
+        <span class="tip-icon">2</span>
+        <span>Move to an area with a stronger network signal.</span>
+      </div>
+
+      <div class="tip">
+        <span class="tip-icon">3</span>
+        <span>Try reconnecting using the button below.</span>
+      </div>
+
+      <div class="tip">
+        <span class="tip-icon">4</span>
+        <span>For your protection, don't retry a financial transaction until your connection and its status have been confirmed.</span>
+      </div>
+    </section>
+
+    <button class="retry-button" id="retryButton" type="button">
+      Check Connection Again
+    </button>
+
+    <div>
+      <a class="home-link" href="./index.html">
+        Return to EV Global Home
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <strong>EV GLOBAL ATM NETWORK</strong><br>
+    Headquarters: Wau Town, South Sudan<br>
+    © <span id="year"></span> EV Global. All rights reserved.<br>
+    Demo website — no real banking transactions are processed.
+  </footer>
+
+  <script>
+    const retryButton = document.getElementById("retryButton");
+
+    retryButton.addEventListener("click", function () {
+      retryButton.textContent = "Checking connection...";
+      retryButton.disabled = true;
+
+      if (navigator.onLine) {
+        window.location.href = "./index.html";
+      } else {
+        retryButton.textContent = "Still Offline — Try Again";
+        retryButton.disabled = false;
+      }
+    });
+
+    window.addEventListener("online", function () {
+      window.location.href = "./index.html";
+    });
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+  </html>
+
